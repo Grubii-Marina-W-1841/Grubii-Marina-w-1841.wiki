@@ -11,3 +11,11 @@ Manager_proiect
 
 
 IMAGINE ARHITECTURALA https://imgur.com/a/14uaQjz
+
+
+RESURSELE FOLOSITE
+
+-Proiect manager__1
+-Tester__2
+-Dezvoltatori__1
+-Consultant__1
