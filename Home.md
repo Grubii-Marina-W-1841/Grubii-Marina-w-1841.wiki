@@ -10,4 +10,4 @@ ROLUL MEMBRULUI DE ECHIPA
 Manager_proiect
 
 
-IMAGINE ARHITECTURALA ![](https://www.google.com/search?q=wireframuri&tbm=isch&ved=2ahUKEwiw85HS-oLzAhUJfBoKHbk1AGcQ2-cCegQIABAA&oq=wireframuri&gs_lcp=CgNpbWcQAzoECAAQQzoICAAQgAQQsQM6CwgAEIAEELEDEIMBOgUIABCABDoECAAQHlC3KliYS2CUTmgAcAB4AIABwAGIAegJkgEDNi41mAEAoAEBqgELZ3dzLXdpei1pbWewAQDAAQE&sclient=img&ei=gPBCYbCzHYn4abnrgLgG&bih=968&biw=960#imgrc=TQs15r1iKR7tkM)
+IMAGINE ARHITECTURALA ![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.storyboardthat.com%2Fro%2Farticles%2Fb%2Fwireframe-%25C8%2599abloane-%25C8%2599i-ghiduri&psig=AOvVaw3uqyuumVG0Q5zt9BR2MsUn&ust=1631863307566000&source=images&cd=vfe&ved=0CAgQjRxqFwoTCICSht_6gvMCFQAAAAAdAAAAABAD)
