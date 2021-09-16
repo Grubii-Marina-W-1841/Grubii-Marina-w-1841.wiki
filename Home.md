@@ -9,4 +9,5 @@ ROLUL MEMBRULUI DE ECHIPA
 
 Manager_proiect
 
-Imagine> https://imgur.com/a/14uaQjz
+
+IMAGINE ARHITECTURALA https://imgur.com/a/14uaQjz
