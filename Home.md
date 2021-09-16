@@ -10,4 +10,4 @@ ROLUL MEMBRULUI DE ECHIPA
 Manager_proiect
 
 
-IMAGINE ARHITECTURALA ![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fdribbble.com%2Fli-dfo%2Fcollections%2F1863573-wireframe&psig=AOvVaw0v1BxXonKf6ZGLXSh8H6n6&ust=1631863596653000&source=images&cd=vfe&ved=0CAgQjRxqFwoTCLi46eP7gvMCFQAAAAAdAAAAABAE)
+IMAGINE ARHITECTURALA ![](https://imgur.com/a/14uaQjz)
