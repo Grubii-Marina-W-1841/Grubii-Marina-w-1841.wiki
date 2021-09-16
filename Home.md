@@ -9,4 +9,4 @@ ROLUL MEMBRULUI DE ECHIPA
 
 Manager_proiect
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.storyboardthat.com%2Fro%2Farticles%2Fb%2Fwireframe-%25C8%2599abloane-%25C8%2599i-ghiduri&psig=AOvVaw3uqyuumVG0Q5zt9BR2MsUn&ust=1631863307566000&source=images&cd=vfe&ved=0CAgQjRxqFwoTCICSht_6gvMCFQAAAAAdAAAAABAD)
+Imagine> https://imgur.com/a/14uaQjz
