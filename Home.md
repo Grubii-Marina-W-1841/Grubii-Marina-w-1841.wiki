@@ -10,4 +10,4 @@ ROLUL MEMBRULUI DE ECHIPA
 Manager_proiect
 
 
-IMAGINE ARHITECTURALA ![](https://www.google.com/search?q=wireframuri&tbm=isch&ved=2ahUKEwiw85HS-oLzAhUJfBoKHbk1AGcQ2-cCegQIABAA&oq=wireframuri&gs_lcp=CgNpbWcQAzoECAAQQzoICAAQgAQQsQM6CwgAEIAEELEDEIMBOgUIABCABDoECAAQHlC3KliYS2CUTmgAcAB4AIABwAGIAegJkgEDNi41mAEAoAEBqgELZ3dzLXdpei1pbWewAQDAAQE&sclient=img&ei=)
+IMAGINE ARHITECTURALA ![](https://www.google.com/search?q=wireframuri&tbm=isch&ved=2ahUKEwiw85HS-oLzAhUJfBoKHbk1AGcQ2-cCegQIABAA&oq=wireframuri&gs_lcp=CgNpbWcQAzoECAAQQzoICAAQgAQQsQM6CwgAEIAEELEDEIMBOgUIABCABDoECAAQHlC3KliYS2CUTmgAcAB4AIABwAGIAegJkgEDNi41mAEAoAEBqgELZ3dzLXdpei1pbWewAQDAAQE&sclient=img&ei=gPBCYbCzHYn4abnrgLgG&bih=968&biw=960#imgrc=TQs15r1iKR7tkM)
